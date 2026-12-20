@@ -1,0 +1,10 @@
+DirectoryIndex index.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(www\.)?transportnaarspanje\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^(?:index\.html)?$ https://www.autorepatriering.be/autotransport-spanje/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?transportnaarspanje\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^voertuigtransportspanje(?:/index\.html|/)?$ https://www.autorepatriering.be/autotransport-spanje/ [R=301,L,NE]
+</IfModule>
